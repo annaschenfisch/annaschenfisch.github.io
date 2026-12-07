@@ -130,14 +130,22 @@ Joint with Ryan Grady.
 </div>
 
 ## Preprints or Conference Contributions
+[Velo\v{c}ech: Fast computation of \v{C}ech persistent homology in high
+dimension](https://arxiv.org/abs/2612.07128)\ 
+Joint with H{\aa}vard Bakke Bjerkevik, Barbara Giunti, and Martina Scolamiero.
+
+[Point Set Mappings under Grouped Translation](https://arxiv.org/abs/2612.07440)
+Joint with Thomas C. van Dijk, Erwin Glazenburg, Lotte Lakeman, Wouter
+Meulemans, Arjen Simons, and Kevin Verbeek. 
+
+
 [Point Set Transformations using Given Groups](../../files/Grouped_Motion.pdf)\
-Joint with .Thomas C. van Dijk, Erwin Glazenburg, Wouter Meulemans, and Arjen Simons. 
+Joint with Thomas C. van Dijk, Erwin Glazenburg, Wouter Meulemans, and Arjen Simons. 
 European Conference on Computational Geometry, 2026.
 
 [Which Vertical Graphs are non-VPHT Reconstructible?](https://arxiv.org/pdf/2603.07809)\
 Joint with Jette Gutzeit, Kalani Kistler, and Tim Ophelders.
 European Conference on Computational Geometry, 2026.
-
 
 [Sweeping Orders for Simplicial Complex Reconstruction](https://arxiv.org/pdf/2501.01901) \
 Joint with Tim Ophelders. 
