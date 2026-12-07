@@ -130,8 +130,7 @@ Joint with Ryan Grady.
 </div>
 
 ## Preprints or Conference Contributions
-[Veločech: Fast computation of Čech persistent homology in high
-dimension](https://arxiv.org/abs/2612.07128)\ 
+[Veločech: Fast computation of Čech persistent homology in high dimension](https://arxiv.org/abs/2612.07128)\ 
 Joint with Håvard Bakke Bjerkevik, Barbara Giunti, and Martina Scolamiero.
 
 [Point Set Mappings under Grouped Translation](https://arxiv.org/abs/2612.07440)\
