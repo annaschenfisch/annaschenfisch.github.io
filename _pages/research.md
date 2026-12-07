@@ -130,11 +130,11 @@ Joint with Ryan Grady.
 </div>
 
 ## Preprints or Conference Contributions
-[Velo\v{c}ech: Fast computation of \v{C}ech persistent homology in high
+[Veločech: Fast computation of Čech persistent homology in high
 dimension](https://arxiv.org/abs/2612.07128)\ 
-Joint with H{\aa}vard Bakke Bjerkevik, Barbara Giunti, and Martina Scolamiero.
+Joint with Håvard Bakke Bjerkevik, Barbara Giunti, and Martina Scolamiero.
 
-[Point Set Mappings under Grouped Translation](https://arxiv.org/abs/2612.07440)
+[Point Set Mappings under Grouped Translation](https://arxiv.org/abs/2612.07440)\
 Joint with Thomas C. van Dijk, Erwin Glazenburg, Lotte Lakeman, Wouter
 Meulemans, Arjen Simons, and Kevin Verbeek. 
 
